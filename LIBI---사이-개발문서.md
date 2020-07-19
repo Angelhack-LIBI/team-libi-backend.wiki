@@ -1,0 +1,30 @@
+# LIBI 개발문서
+Repository : https://github.com/Angelhack-LIBI  
+API Docs : https://libi-backend-2minchul.endpoint.ainize.ai/docs/  
+Ainize Docs : https://ainize.ai/2minchul/libi-backend  
+이슈 관리 : https://trello.com/b/CkuMrfPh/libi-qa  
+## Skills
+### FrontEnd
+* React
+### BackEnd
+* Python 3.8
+* Django
+* SQLite
+* Docker 
+* Ainize
+
+## Models
+![erd](https://i.imgur.com/NQdar4t.png)
+
+
+## 기능
+### Account(계정)
+* 로그인
+* 회원가입
+
+### Sharing(공구, 재고 구매 및 판매)
+* 현재 위치에 대한 전체 조회
+* 공구 및 판매 상세 조회
+* 공구 및 판매 검색 
+* 현재 위치에 대한 공구 및 판매 글 작성, 수정, 삭제
+* 공구 참가 신청
